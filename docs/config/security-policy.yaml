@@ -1,0 +1,11 @@
+version: 1
+service: ztcg-hardened-platform
+rate_limiting:
+  login_per_minute: 10
+  burst_status_code: 429
+authorization:
+  enforce_object_ownership: true
+  unauthorized_status_code: 403
+audit_logging:
+  hash_algorithm: sha256
+  key_rotation_days: 30
